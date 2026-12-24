@@ -24,3 +24,7 @@ Webサイトやブログに埋め込める、無料の計算ウィジェット�
 ## ライセンス
 
 MIT。クレジット表記は任意です。
+
+## 偏差値計算
+
+- [偏差値計算 — テストの点数から偏差値を求める](https://dentakuonline.com/hensachi-calculator.html)
